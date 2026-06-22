@@ -241,13 +241,19 @@ model weights will need to be downloaded from the saved Colab output.
 
 ## 9. Baseline Reflection
 
-**Overall baseline accuracy:** [paste your number here]
+**Overall baseline accuracy:** 100% (zero-shot llama-3.3-70b-versatile on 32-example test set)
 
 **Where the baseline struggled:**
-[Which label had the lowest F1? Did it confuse hot_take and analysis?
-Write 2–3 sentences on what you noticed.]
+The baseline did not struggle on this test set — it achieved 100% accuracy across all
+three labels. This is a known limitation of evaluating on 32 clean, clearly written
+examples. A large zero-shot LLM has no difficulty with unambiguous examples. The
+baseline would likely struggle on borderline cases like the referee/VAR posts flagged
+during annotation, where the reaction/hot_take distinction depends on context rather
+than vocabulary.
 
 **Hypothesis for fine-tuning:**
-[e.g., "The zero-shot model confused hot_take and analysis on short posts.
-I expect the fine-tuned model to do better because it will learn the specific
-patterns in my labeled examples."]
+The zero-shot baseline performed perfectly on clean examples but would likely fail on
+ambiguous posts where the label depends on event anchoring rather than surface
+vocabulary. The fine-tuned model should learn community-specific patterns from the
+training data, but may still struggle on the same short, context-dependent posts that
+the zero-shot model would also find hard.

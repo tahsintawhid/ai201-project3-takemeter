@@ -345,6 +345,15 @@ include the hardest borderline cases (referee/VAR posts), which would likely hav
 surfaced disagreements had they been included.
 
 ---
+### Model weights
+The model weights are not included in this repository due to file size. To run
+`app.py` locally, download the model from Colab after training by running:
+```python
+model.save_pretrained("./takemeter_model")
+tokenizer.save_pretrained("./takemeter_model")
+```
+Then place the `takemeter_model` folder in the repo root before running `app.py`.
+
 
 ## How to Run
 
