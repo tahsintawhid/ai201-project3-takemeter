@@ -85,6 +85,26 @@ league"). Decision rule: if the post is anchored to a specific event that just h
 and the claim is driven by that moment, label it `reaction`. If the claim is stated as a
 general truth independent of a specific event, label it `hot_take`.
 
+### Additional hard cases encountered during annotation
+
+**Hard case 1:**
+> "This referee has completely lost control of the match."
+- Could be: `reaction` or `hot_take`
+- Decision: `reaction`
+- Reasoning: The post is tied to a specific match moment and expresses frustration in the moment rather than making a general claim about referees.
+
+**Hard case 2:**
+> "VAR is ruining football completely."
+- Could be: `reaction` or `hot_take`
+- Decision: `hot_take`
+- Reasoning: The claim is stated as a general truth about VAR as a system, not tied to a specific moment — it asserts rather than reacts.
+
+**Hard case 3:**
+> "The referee completely killed the flow of the game."
+- Could be: `reaction` or `hot_take`
+- Decision: `reaction`
+- Reasoning: Anchored to a specific match's flow, expressing a feeling about what happened rather than a broad claim about referees generally.
+
 ---
 
 ## 4. Data Collection Plan
