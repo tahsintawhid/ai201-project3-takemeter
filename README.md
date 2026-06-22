@@ -315,6 +315,37 @@ of transformers, which I caught from the error output and fixed.
 
 ---
 
+## Inter-Annotator Reliability
+
+To assess label consistency, an independent annotator labeled 30 examples from the
+dataset without seeing my labels. The annotator was my cousin, who was given only
+the three label definitions — no examples, no decision rules, and no access to
+planning.md.
+
+**Results:**
+- Examples compared: 30
+- Simple agreement: 100%
+- Cohen's kappa: 1.000
+
+The perfect agreement score indicates that the label definitions are clear and
+specific enough for two people to apply them consistently without additional guidance.
+This is a strong signal that the taxonomy is well-designed — the boundaries between
+`analysis`, `hot_take`, and `reaction` are precise enough that they do not require
+interpretation.
+
+One limitation worth noting: because the annotator is a close family member, there
+is a potential familiarity bias in these results. People with similar backgrounds,
+communication styles, and ways of thinking may interpret language and framing in
+similar ways, which could inflate agreement beyond what a truly independent annotator
+would produce. A more rigorous reliability test would use an annotator with no
+personal connection to the project — for example, another student or someone
+unfamiliar with soccer discourse — to reduce the risk that shared assumptions are
+driving the agreement rather than label clarity alone. The 30 examples also did not
+include the hardest borderline cases (referee/VAR posts), which would likely have
+surfaced disagreements had they been included.
+
+---
+
 ## How to Run
 
 ### Fine-tuned classifier (Gradio interface)

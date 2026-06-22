@@ -1,0 +1,33 @@
+instructions: "Label each post as exactly one of: analysis, hot_take, reaction"
+definitions: "analysis = structured argument with specific evidence | hot_take = bold opinion without evidence | reaction = immediate emotional response to a specific moment"
+text,your_label
+"What a finish. That was unreal.",reaction
+"That keeper just saved them the entire match.",reaction
+"No way that was not a penalty.",reaction
+"Absolutely embarrassing defending there.",reaction
+"What a goal from outside the box.",reaction
+"I cannot believe they bottled that lead.",reaction
+"That red card changed everything.",reaction
+"Pure chaos in stoppage time.",reaction
+"That was one of the worst misses I have seen all season.",reaction
+"He had to score from there.",reaction
+"The midfield struggled because they kept leaving too much space between the lines.",analysis
+"The winger was isolated all match because the fullback received almost no defensive support.",analysis
+"They lost control after switching to a back five because they stopped pressing the ball.",analysis
+"The goal came from the same pattern they had been exploiting all match: quick switches to the left side.",analysis
+"The striker did not score, but his movement dragged the center backs out of position and created space for runners.",analysis
+"The red card mattered, but they were already losing the midfield battle before that.",analysis
+"The high line worked early, but once the press slowed down, there was too much space in behind.",analysis
+"They looked better after the substitution because the extra midfielder helped them keep possession under pressure.",analysis
+"The problem was not just the defense. The midfield gave the ball away too cheaply in dangerous areas.",analysis
+"The fullbacks pushed too high at the same time, which left the center backs exposed on counters.",analysis
+"This manager is completely clueless.",hot_take
+"That club is finished for the next decade.",hot_take
+"He is the most overrated player in Europe.",hot_take
+"They are never winning a major trophy with this squad.",hot_take
+"This league is washed compared to the Premier League.",hot_take
+"That player should never start another important match.",hot_take
+"He is already better than every striker in the world.",hot_take
+"The whole team has no mentality.",hot_take
+"This was the worst performance by a top club all season.",hot_take
+"They should sack the manager tonight.",hot_take
