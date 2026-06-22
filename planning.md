@@ -238,3 +238,16 @@ classifier, and displays the label and confidence score.
 
 **Plan:** Implement in `app.py` using Gradio. Document how to run it in README. The
 model weights will need to be downloaded from the saved Colab output.
+
+## 9. Baseline Reflection
+
+**Overall baseline accuracy:** [paste your number here]
+
+**Where the baseline struggled:**
+[Which label had the lowest F1? Did it confuse hot_take and analysis?
+Write 2–3 sentences on what you noticed.]
+
+**Hypothesis for fine-tuning:**
+[e.g., "The zero-shot model confused hot_take and analysis on short posts.
+I expect the fine-tuned model to do better because it will learn the specific
+patterns in my labeled examples."]
